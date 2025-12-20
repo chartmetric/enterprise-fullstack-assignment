@@ -4,7 +4,7 @@
 
 I've implemented a **production-grade GitHub App + AI SRE system** called **IncidentFox** that automatically detects, diagnoses, and helps fix deployment failures in Coolify preview environments.
 
-This is a complete, ready-to-deploy solution built specifically for the pain points described by Eunhye Lim at Chartmetric.
+This is a complete, ready-to-deploy solution built specifically for deployment-preview pain points at Extend.
 
 ---
 
@@ -478,7 +478,7 @@ All key events logged with structured data:
 
 ## 🤝 Credits
 
-Built for **Eunhye Lim** and the **Chartmetric** team as a solution to real deployment pain points identified during product discovery.
+Built for the **Extend** team as a solution to real deployment pain points identified during product discovery.
 
 **Built by**: Claude (Anthropic) via Claude Code
 **Architecture**: Senior staff+ level system design

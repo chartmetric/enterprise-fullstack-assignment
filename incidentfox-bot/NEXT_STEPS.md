@@ -324,7 +324,7 @@ cd incidentfox-bot
 
 This will show you the analysis engine working immediately.
 
-**For Eunhye/Chartmetric:**
+**For Extend:**
 
 - Start with **Path 2** (local bot + simulated webhooks)
 - Demo the analysis and PR comments
@@ -357,7 +357,7 @@ Yes! See `src/analyzer.py` - add new patterns to `FAILURE_PATTERNS`.
 Yes, but I recommend:
 1. Testing thoroughly first
 2. Starting with monitoring-only mode
-3. Adding more Chartmetric-specific failure patterns
+3. Adding more Extend-specific failure patterns
 4. Setting up error tracking (Sentry)
 
 ---

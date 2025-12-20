@@ -59,7 +59,7 @@ SCENARIOS = {
 [2025-12-15T12:00:15Z] Step 5/10 : RUN npm install
 [2025-12-15T12:00:45Z] npm ERR! code ERESOLVE
 [2025-12-15T12:00:45Z] npm ERR! ERESOLVE unable to resolve dependency tree
-[2025-12-15T12:00:45Z] npm ERR! While resolving: chartmetric-app@1.0.0
+[2025-12-15T12:00:45Z] npm ERR! While resolving: extend-app@1.0.0
 [2025-12-15T12:00:45Z] npm ERR! Found: react@18.2.0
 [2025-12-15T12:00:45Z] npm ERR! node_modules/react
 [2025-12-15T12:00:45Z] npm ERR!   react@"^18.2.0" from the root project
@@ -113,7 +113,7 @@ def analyze_scenario(scenario_name: str):
     print("\n📊 Running Analysis Engine...")
     result = analyzer.analyze(
         logs=scenario["logs"],
-        repo_name="chartmetric/enterprise-fullstack-assignment",
+        repo_name="extend/enterprise-fullstack-assignment",
         pr_number=scenario["pr"],
         branch_name=scenario["branch"],
     )
@@ -154,7 +154,7 @@ def analyze_scenario(scenario_name: str):
         analysis=result,
         pr_number=scenario["pr"],
         deployment_url=f"https://coolify.example.com/deployment/test-{scenario['pr']}",
-        repo_name="chartmetric/enterprise-fullstack-assignment",
+        repo_name="extend/enterprise-fullstack-assignment",
     )
 
     print("\n💬 Generated PR Comment:")

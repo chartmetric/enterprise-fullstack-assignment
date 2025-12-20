@@ -65,9 +65,9 @@ Coolify Cloud may ask you to connect a server for deployments.
 
 1. In Coolify dashboard, click **"New Resource"** or **"Add Application"**
 2. Select **"GitHub"** as source
-3. Choose repository: **`chartmetric/enterprise-fullstack-assignment`**
+3. Choose repository: **`extend/enterprise-fullstack-assignment`** (or your Extend fork)
 4. Configure:
-   - **Name:** chartmetric-preview
+   - **Name:** extend-preview
    - **Environment:** Create new environment called "preview"
    - **Branch:** `main` (will be overridden per PR)
    - **Build Pack:** Docker Compose
@@ -77,11 +77,11 @@ Coolify Cloud may ask you to connect a server for deployments.
    Click "Add Environment Variable" and add these:
 
    ```
-   NEXT_PUBLIC_API_URL=http://backend:5001
-   DATABASE_URL=postgresql://postgres:password@db:5432/chartmetric
+   NEXT_PUBLIC_API_URL=http://api:5000
+   DATABASE_URL=postgresql://postgres:password@db:5432/app
    POSTGRES_USER=postgres
    POSTGRES_PASSWORD=password
-   POSTGRES_DB=chartmetric
+   POSTGRES_DB=app
    ```
 
 6. **Preview Deployments:**
@@ -228,7 +228,7 @@ Before creating the test PR, verify:
 
 - [ ] Coolify account created
 - [ ] GitHub connected to Coolify
-- [ ] Application created in Coolify (chartmetric-preview)
+- [ ] Application created in Coolify (extend-preview)
 - [ ] Preview deployments enabled
 - [ ] Coolify webhook configured with `https://066ae13c072c.ngrok-free.app/webhooks/coolify`
 - [ ] GitHub App webhook updated with `https://066ae13c072c.ngrok-free.app/webhooks/github`

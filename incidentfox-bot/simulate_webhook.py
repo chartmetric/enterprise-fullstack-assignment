@@ -48,7 +48,7 @@ SCENARIOS = {
 [2025-12-15T12:00:15Z] Step 5/10 : RUN npm install
 [2025-12-15T12:00:45Z] npm ERR! code ERESOLVE
 [2025-12-15T12:00:45Z] npm ERR! ERESOLVE unable to resolve dependency tree
-[2025-12-15T12:00:45Z] npm ERR! While resolving: chartmetric-app@1.0.0
+[2025-12-15T12:00:45Z] npm ERR! While resolving: extend-app@1.0.0
 [2025-12-15T12:00:45Z] npm ERR! Found: react@18.2.0
 [2025-12-15T12:00:45Z] npm ERR! node_modules/react
 [2025-12-15T12:00:45Z] npm ERR!   react@"^18.2.0" from the root project
@@ -100,7 +100,7 @@ def send_coolify_webhook(
         "deployment": {
             "id": f"deployment-{pr_number}-{datetime.utcnow().timestamp()}",
             "status": "failed",
-            "application_id": "app-chartmetric-preview",
+            "application_id": "app-extend-preview",
             "environment": f"preview-pr-{pr_number}",
             "logs": scenario["logs"],
             "started_at": "2025-12-15T10:30:00Z",
@@ -108,17 +108,17 @@ def send_coolify_webhook(
             "exit_code": 1,
         },
         "application": {
-            "id": "app-chartmetric-preview",
-            "name": "chartmetric-preview",
+            "id": "app-extend-preview",
+            "name": "extend-preview",
             "repository": {
-                "url": "https://github.com/chartmetric/enterprise-fullstack-assignment",
+                "url": "https://github.com/extend/enterprise-fullstack-assignment",
                 "branch": f"pr-{pr_number}",
-                "full_name": "chartmetric/enterprise-fullstack-assignment",
+                "full_name": "extend/enterprise-fullstack-assignment",
             },
         },
         "pull_request": {
             "number": pr_number,
-            "url": f"https://github.com/chartmetric/enterprise-fullstack-assignment/pull/{pr_number}",
+            "url": f"https://github.com/extend/enterprise-fullstack-assignment/pull/{pr_number}",
         },
     }
 

@@ -1,5 +1,5 @@
 services:
-  frontend:
+  web:
     build:
       context: ./frontend
       dockerfile: Dockerfile
@@ -7,12 +7,12 @@ services:
     ports:
       - '3000:3000'
     depends_on:
-      - backend
+      - api
     environment:
-      - NEXT_PUBLIC_API_URL=http://backend:5000
+      - NEXT_PUBLIC_API_URL=http://api:5000
     restart: unless-stopped
 
-  backend:
+  api:
     build:
       context: ./backend
       dockerfile: Dockerfile
@@ -27,7 +27,7 @@ services:
       - DB_PORT=5432
       - DB_USER=postgres
       - DB_PASSWORD=postgres
-      - DB_NAME=chartmetric
+      - DB_NAME=app
       - PORT=5000
     restart: unless-stopped
 
@@ -37,11 +37,12 @@ services:
     ports:
       - '5432:5432'
     environment:
-      - POSTGRES_DB=chartmetric
+      - POSTGRES_DB=app
       - POSTGRES_USER=postgres
       - POSTGRES_PASSWORD=postgres
     volumes:
       - postgres_data:/var/lib/postgresql/data
+      - ./db/init.sql:/docker-entrypoint-initdb.d/01-init.sql:ro
     healthcheck:
       test: ['CMD-SHELL', 'pg_isready -U postgres']
       interval: 5s

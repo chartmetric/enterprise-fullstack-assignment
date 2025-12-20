@@ -31,9 +31,9 @@ const HomePage = () => {
     <div className={styles.container}>
       {/* Main Content */}
       <div className={styles.main}>
-        <h1>🎵 Chartmetric Artist Performance Dashboard</h1>
+        <h1>Full-Stack Starter Dashboard</h1>
         <p>
-          This is the main page for your assignment. Start building from here!
+          This is a simple starter page that fetches data from the API. Replace it with your app.
         </p>
 
         {/* Summary Section */}

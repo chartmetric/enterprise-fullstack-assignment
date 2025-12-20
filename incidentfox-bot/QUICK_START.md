@@ -113,7 +113,7 @@ Each will show you what IncidentFox would post to GitHub.
 
 Follow `../COOLIFY_LOCAL_SETUP.md` to:
 1. Install Coolify locally or use Coolify Cloud
-2. Configure the chartmetric repo in Coolify
+2. Configure the Extend repo in Coolify
 3. Set up webhooks from Coolify → IncidentFox
 4. Create PRs with deliberate bugs
 5. Watch IncidentFox automatically diagnose and fix them!

@@ -240,7 +240,7 @@ MIT License - see LICENSE file for details
 
 ## 🙏 Acknowledgments
 
-Built for **Eunhye Lim** and the **Chartmetric** team as a solution to real deployment pain points.
+Built for the **Extend** team as a solution to real deployment pain points.
 
 ---
 

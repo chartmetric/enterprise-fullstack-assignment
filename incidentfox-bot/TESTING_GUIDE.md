@@ -133,9 +133,9 @@ def send_deployment_webhook(status: str, pr_number: int, logs: str):
             "finished_at": "2025-12-15T10:35:00Z",
         },
         "application": {
-            "name": "chartmetric-preview",
+            "name": "extend-preview",
             "repository": {
-                "url": "https://github.com/chartmetric/enterprise-fullstack-assignment",
+                "url": "https://github.com/extend/enterprise-fullstack-assignment",
                 "branch": f"pr-{pr_number}",
             },
         },
@@ -216,7 +216,7 @@ GitHub PR → Coolify (deploys preview) → IncidentFox (analyzes failures) → 
 curl -fsSL https://cdn.coollabs.io/coolify/install.sh | bash
 ```
 
-2. **Configure Coolify for the Chartmetric repo:**
+2. **Configure Coolify for the Extend repo:**
    - Add the repo as an application
    - Use the `.coolify/config.json` I created in the main repo
    - Set up GitHub integration
@@ -244,7 +244,7 @@ ngrok http 8000
 5. **Test the full flow:**
 
 ```bash
-# In the main chartmetric repo
+# In the main repo
 git checkout -b test/introduce-bug
 
 # Introduce a bug (e.g., remove DATABASE_URL from docker-compose.yml)
@@ -275,7 +275,7 @@ gh pr create --title "Test: Introduce deployment bug" --body "Testing IncidentFo
 
 ## 🎬 Demo Script for Stakeholders
 
-If you want to demo IncidentFox to Eunhye or other stakeholders, use **Option 2** with this script:
+If you want to demo IncidentFox to stakeholders, use **Option 2** with this script:
 
 ```bash
 # Terminal 1: Start bot
@@ -309,12 +309,12 @@ Here are specific bugs you can introduce to test IncidentFox:
 # BEFORE (working)
 backend:
   environment:
-    - DATABASE_URL=postgresql://postgres:password@db:5432/chartmetric
+    - DATABASE_URL=postgresql://postgres:password@db:5432/app
 
 # AFTER (broken)
 backend:
   environment:
-    # - DATABASE_URL=postgresql://postgres:password@db:5432/chartmetric  # ← Comment out
+    # - DATABASE_URL=postgresql://postgres:password@db:5432/app  # ← Comment out
 ```
 
 **Expected:** IncidentFox detects missing `DATABASE_URL`, suggests adding it back
@@ -422,10 +422,10 @@ Once testing is successful:
 
 1. Deploy IncidentFox to production (see `docs/DEPLOYMENT.md`)
 2. Set up monitoring (logs, metrics, alerts)
-3. Onboard Chartmetric team
+3. Onboard Extend team
 4. Iterate based on real failure patterns
 5. Expand failure mode coverage
-6. Add custom failure patterns specific to Chartmetric's stack
+6. Add custom failure patterns specific to Extend's stack
 
 ---
 
